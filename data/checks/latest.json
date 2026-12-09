@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:15:48Z",
+ "generated": "2026-12-09T16:07:58Z",
  "latest": {
   "pravo-altai-republic|russia/altai-republic/acts": {
    "attempt": 1,
@@ -12,26 +12,33 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1257,
+    "checked": 1259,
     "current": 1257,
     "gone": 0,
     "held": 1257,
     "newest_in_repo": "2026-11-23",
-    "pending": 0,
+    "pending": 2,
     "repo": 1257,
-    "source_in_scope": 1257
+    "source_in_scope": 1259
    },
-   "check_id": "ru-pravo-altai-republic-20261208T052025Z",
-   "commits": null,
+   "check_id": "ru-pravo-altai-republic-20261209T151108Z",
+   "commits": {
+    "count": 2,
+    "from": "090931901e730dca090cf6d39b927a01de402446",
+    "to": "35f350687efbba659ff0eca00342c14897cc4e69"
+   },
    "corpus": "russia/altai-republic/acts",
    "error": null,
-   "finished": "2026-12-08T05:20:58Z",
+   "finished": "2026-12-09T15:11:53Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region04: 1257 law-type documents listed (every page read); 1257 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region04: 1259 law-type documents listed (every page read); 1257 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "0400202612080009",
+     "0400202612080010"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +46,29 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "0400202612080009",
+     "0400202612080010"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1257 law-type documents in block region04; newest published 2026-11-23",
+   "snapshot": "1259 law-type documents in block region04; newest published 2026-12-08",
    "source": "pravo-altai-republic",
-   "started": "2026-12-08T05:20:25Z",
+   "started": "2026-12-09T15:11:08Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261209-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +77,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 155,
+    "versions_checked": 156,
     "versions_differ": 0
    }
   }
