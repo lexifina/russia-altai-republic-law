@@ -1,6 +1,6 @@
 # How this repository was made (Altai Republic)
 
-This file is written by the build on 2026-11-24, the day the source data was retrieved.
+This file is written by the build on 2026-12-09, the day the source data was retrieved.
 
 ## Sources
 
@@ -36,23 +36,23 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `zakony-2023` | Altai Republic: catalogue of the laws published in 2023 (facts only, no law text) | 11 | 2023-03-22 to 2023-12-26 |
 | `zakony-2024` | Altai Republic: catalogue of the laws published in 2024 (facts only, no law text) | 9 | 2024-04-03 to 2024-12-26 |
 | `zakony-2025` | Altai Republic: catalogue of the laws published in 2025 (facts only, no law text) | 19 | 2025-03-04 to 2025-12-26 |
-| `zakony-2026` | Altai Republic: catalogue of the laws published in 2026 (facts only, no law text) | 12 | 2026-02-10 to 2026-11-23 |
+| `zakony-2026` | Altai Republic: catalogue of the laws published in 2026 (facts only, no law text) | 13 | 2026-02-10 to 2026-12-08 |
 
-The build made 155 commits:
+The build made 156 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 12 | baseline texts where the record starts |
-| 143 | named laws, court decisions and treaties |
+| 144 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-11-24.
+- 0 commits on the branch `future`: laws not yet in force on 2026-12-09.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 143 laws in the record.
-- 298 tags.
+- 144 laws in the record.
+- 300 tags.
 
 ## Dates
 
@@ -64,7 +64,7 @@ When a law gives no date of its own, the default rule applies: Catalogue entries
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `56be820e14a95ddaefe237fc8545c316dccad8dd3fb94859b2fd6d3480098ad9` (1163332 bytes).
+- Corpus: sha256 `49b26eca293fab06458d4178e60564941caa07328c00e90f222cdb904395258c` (1264607 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

@@ -1,6 +1,6 @@
 # Altai Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-02-10 (latest in force: 2026-11-23) · <http://publication.pravo.gov.ru/documents/block/region04>
+Законы 2026 · 13 versions, from 2026-02-10 (latest in force: 2026-12-08) · <http://publication.pravo.gov.ru/documents/block/region04>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -24,6 +24,8 @@
 | Закон № 113-РЗ | [113-rz.md](113-rz.md) | 1 | 2026-11-23 |
 | Закон № 114-РЗ | [114-rz.md](114-rz.md) | 1 | 2026-11-23 |
 | Закон № 115-РЗ | [115-rz.md](115-rz.md) | 1 | 2026-11-23 |
+| Закон № 116-РЗ | [116-rz.md](116-rz.md) | 1 | 2026-12-08 |
+| Закон № 117-РЗ | [117-rz.md](117-rz.md) | 1 | 2026-12-08 |
 | Закон № 12-РЗ | [12-rz.md](12-rz.md) | 1 | 2026-03-27 |
 | Закон № 13-РЗ | [13-rz.md](13-rz.md) | 1 | 2026-03-27 |
 | Закон № 14-РЗ | [14-rz.md](14-rz.md) | 1 | 2026-03-27 |
