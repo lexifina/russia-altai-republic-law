@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:07:58Z",
+ "generated": "2026-12-10T01:03:47Z",
  "latest": {
   "pravo-altai-republic|russia/altai-republic/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 1259,
-    "current": 1257,
+    "current": 1259,
     "gone": 0,
-    "held": 1257,
-    "newest_in_repo": "2026-11-23",
-    "pending": 2,
-    "repo": 1257,
+    "held": 1259,
+    "newest_in_repo": "2026-12-08",
+    "pending": 0,
+    "repo": 1259,
     "source_in_scope": 1259
    },
-   "check_id": "ru-pravo-altai-republic-20261209T151108Z",
-   "commits": {
-    "count": 2,
-    "from": "090931901e730dca090cf6d39b927a01de402446",
-    "to": "35f350687efbba659ff0eca00342c14897cc4e69"
-   },
+   "check_id": "ru-pravo-altai-republic-20261210T000226Z",
+   "commits": null,
    "corpus": "russia/altai-republic/acts",
    "error": null,
-   "finished": "2026-12-09T15:11:53Z",
+   "finished": "2026-12-10T00:03:10Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region04: 1259 law-type documents listed (every page read); 1257 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region04: 1259 law-type documents listed (every page read); 1259 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "0400202612080009",
-     "0400202612080010"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "0400202612080009",
-     "0400202612080010"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1259 law-type documents in block region04; newest published 2026-12-08",
    "source": "pravo-altai-republic",
-   "started": "2026-12-09T15:11:08Z",
+   "started": "2026-12-10T00:02:26Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261209-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
