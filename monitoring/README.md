@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Altai Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 15:04 UTC, Altai Republic: Official Internet Portal of Legal Information (region04): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 15:04 UTC, Altai Republic: Official Internet Portal of Legal Information (region04): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t150409z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 14:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t140413z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 13:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t130411z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 12:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t120409z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 11:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t110409z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 10:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t100408z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 09:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t090412z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 08:04](checks/2026-12.md#ru-pravo-altai-republic-20261216t080410z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 05:10](checks/2026-12.md#ru-pravo-altai-republic-20261216t051002z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 15:04](checks/2026-12.md#ru-pravo-altai-republic-20261215t150408z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 14:04](checks/2026-12.md#ru-pravo-altai-republic-20261215t140408z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 13:04](checks/2026-12.md#ru-pravo-altai-republic-20261215t130409z) | pravo-altai-republic | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
